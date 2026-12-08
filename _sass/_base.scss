@@ -1073,3 +1073,36 @@ nav[data-toggle="toc"] {
     padding-top: 0.5rem;
   }
 }
+
+// News
+
+.news {
+  table {
+    td,
+    th {
+      vertical-align: top;
+    }
+
+    td:last-child,
+    th:last-child {
+      width: 100%;
+    }
+  }
+}
+
+@media (min-width: 576px) {
+  .news {
+    table {
+      td,
+      th {
+        white-space: nowrap;
+        padding-right: 1rem;
+      }
+
+      td:last-child,
+      th:last-child {
+        white-space: normal;
+      }
+    }
+  }
+}
